@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.duckdb
+*.duckdb.wal
+.DS_Store
+.ipynb_checkpoints/
